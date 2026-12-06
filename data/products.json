@@ -161,7 +161,7 @@
       },
       {
         "name": "Bruschetta",
-        "description": "Sapori Di Campagna; Ai Carciofi; Di Melanzane; A Base Di Cipolla Rossa Di Tropea",
+        "description": "Sapori Di Campagna; Ai Carciofi; Di Melanzane; piccante A Base Di Cipolla Rossa Di Tropea",
         "quantity": "",
         "price": ""
       },
@@ -329,6 +329,12 @@
       },
       {
         "name": "Sughetto alle melanzane",
+        "description": "",
+        "quantity": "",
+        "price": ""
+      },
+      {
+        "name": "Confettura di peperoncini",
         "description": "",
         "quantity": "",
         "price": ""
