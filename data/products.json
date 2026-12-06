@@ -372,6 +372,102 @@
     ]
   },
   {
+    "id": "tab-lazio",
+    "name": "Lazio",
+    "items": [
+      {
+        "name": "Caffe in grani 1 kg Amo Roma",
+        "description": "",
+        "quantity": "",
+        "price": ""
+      },
+      {
+        "name": "Caffe in grani 250 gr Amo Roma",
+        "description": "",
+        "quantity": "",
+        "price": ""
+      },
+      {
+        "name": "Caffe macinato 250 gr Amo roma",
+        "description": "",
+        "quantity": "",
+        "price": ""
+      },
+      {
+        "name": "Caffe in capsule Amo Roma",
+        "description": "compatibili nespresso",
+        "quantity": "10 capsule",
+        "price": ""
+      },
+      {
+        "name": "Caffe in grani 1 kg Hermes",
+        "description": "",
+        "quantity": "",
+        "price": ""
+      },
+      {
+        "name": "Caffe in grani 250 gr Hermes",
+        "description": "",
+        "quantity": "",
+        "price": ""
+      },
+      {
+        "name": "Caffe macinato 250 gr Hermes",
+        "description": "",
+        "quantity": "",
+        "price": ""
+      },
+      {
+        "name": "Caffe in capsule Hermes",
+        "description": "compatibili nespresso",
+        "quantity": "10 capsule",
+        "price": ""
+      },
+      {
+        "name": "Caffe in grani 1 kg Angel puro arabica",
+        "description": "",
+        "quantity": "",
+        "price": ""
+      },
+      {
+        "name": "Caffe in grani Angel 250 gr puro arabica",
+        "description": "",
+        "quantity": "",
+        "price": ""
+      },
+      {
+        "name": "Caffe macinato Angel 250 gr puro arabica",
+        "description": "",
+        "quantity": "",
+        "price": ""
+      },
+      {
+        "name": "Caffe in capsule Angel puro arabica",
+        "description": "compatibili nespresso",
+        "quantity": "10 capsule",
+        "price": ""
+      },
+      {
+        "name": "Camomilla",
+        "description": "sacchetto da 30 bustine piramidali",
+        "quantity": "",
+        "price": ""
+      },
+      {
+        "name": "te' verde",
+        "description": "",
+        "quantity": "30 sacchetti piramidali",
+        "price": ""
+      },
+      {
+        "name": "te' rooibos",
+        "description": "",
+        "quantity": "30 bustine piramidali",
+        "price": ""
+      }
+    ]
+  },
+  {
     "id": "tab-liguria",
     "name": "Liguria",
     "items": [
@@ -566,6 +662,96 @@
         "description": "",
         "quantity": "",
         "price": ""
+      },
+      {
+        "name": "Chutnay di fichi con finocchio e pepe rosa",
+        "description": "",
+        "quantity": "",
+        "price": ""
+      },
+      {
+        "name": "Crema di marroni",
+        "description": "",
+        "quantity": "",
+        "price": ""
+      },
+      {
+        "name": "Chutney ai frutti di bosco con cipolla rossa",
+        "description": "",
+        "quantity": "",
+        "price": ""
+      },
+      {
+        "name": "Frutti di bosco con fragoline",
+        "description": "",
+        "quantity": "",
+        "price": ""
+      },
+      {
+        "name": "Crema di pere williams con cioccolato fondente",
+        "description": "",
+        "quantity": "",
+        "price": ""
+      },
+      {
+        "name": "Crema di lampone con cioccolato fondente",
+        "description": "",
+        "quantity": "",
+        "price": ""
+      },
+      {
+        "name": "Composta di lamponi",
+        "description": "",
+        "quantity": "",
+        "price": ""
+      },
+      {
+        "name": "Composta di frutti di bosco",
+        "description": "",
+        "quantity": "",
+        "price": ""
+      },
+      {
+        "name": "Oroblu mirtillo puro",
+        "description": "",
+        "quantity": "",
+        "price": ""
+      },
+      {
+        "name": "Composta di ribes",
+        "description": "",
+        "quantity": "",
+        "price": ""
+      },
+      {
+        "name": "Composta di mirtilli",
+        "description": "",
+        "quantity": "",
+        "price": ""
+      },
+      {
+        "name": "Composta di more",
+        "description": "",
+        "quantity": "",
+        "price": ""
+      },
+      {
+        "name": "Smoothie di mirtilli",
+        "description": "",
+        "quantity": "",
+        "price": ""
+      },
+      {
+        "name": "Nettare di frutti di bosco di montagna",
+        "description": "",
+        "quantity": "",
+        "price": ""
+      },
+      {
+        "name": "Confettura di blu haskap",
+        "description": "",
+        "quantity": "",
+        "price": ""
       }
     ]
   },
@@ -593,6 +779,84 @@
       },
       {
         "name": "Linghuine prezzemolo e aglio",
+        "description": "",
+        "quantity": "",
+        "price": ""
+      }
+    ]
+  },
+  {
+    "id": "tab-molise",
+    "name": "Molise",
+    "items": [
+      {
+        "name": "Confettura di more selvatiche",
+        "description": "",
+        "quantity": "",
+        "price": ""
+      },
+      {
+        "name": "Confettura extra do amarene",
+        "description": "",
+        "quantity": "",
+        "price": ""
+      },
+      {
+        "name": "Composta di pere e tintilia",
+        "description": "",
+        "quantity": "",
+        "price": ""
+      },
+      {
+        "name": "Pomodorini gialli",
+        "description": "",
+        "quantity": "",
+        "price": ""
+      },
+      {
+        "name": "Ceci",
+        "description": "",
+        "quantity": "",
+        "price": ""
+      },
+      {
+        "name": "Lenticchie",
+        "description": "",
+        "quantity": "",
+        "price": ""
+      },
+      {
+        "name": "Farro perlato",
+        "description": "",
+        "quantity": "",
+        "price": ""
+      },
+      {
+        "name": "Salsiccia con sugo di verdure finatriell",
+        "description": "",
+        "quantity": "",
+        "price": ""
+      },
+      {
+        "name": "Fagioli dei briganti",
+        "description": "",
+        "quantity": "",
+        "price": ""
+      },
+      {
+        "name": "Pallotte cacio e uova",
+        "description": "",
+        "quantity": "",
+        "price": ""
+      },
+      {
+        "name": "Zuppa di sanniti",
+        "description": "",
+        "quantity": "",
+        "price": ""
+      },
+      {
+        "name": "Ragu di verdure",
         "description": "",
         "quantity": "",
         "price": ""
